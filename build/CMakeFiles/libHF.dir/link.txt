@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/liblibHF.a CMakeFiles/libHF.dir/src/basis.cpp.o CMakeFiles/libHF.dir/src/gslextra.cpp.o CMakeFiles/libHF.dir/src/gslprint.cpp.o CMakeFiles/libHF.dir/src/integral.cpp.o CMakeFiles/libHF.dir/src/RHF.cpp.o
+/usr/bin/ranlib lib/liblibHF.a

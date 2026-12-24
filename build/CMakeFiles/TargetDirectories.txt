@@ -1,0 +1,4 @@
+/home/monstermansions/Hartree-Fock-master/build/CMakeFiles/libHF.dir
+/home/monstermansions/Hartree-Fock-master/build/CMakeFiles/HF.dir
+/home/monstermansions/Hartree-Fock-master/build/CMakeFiles/edit_cache.dir
+/home/monstermansions/Hartree-Fock-master/build/CMakeFiles/rebuild_cache.dir

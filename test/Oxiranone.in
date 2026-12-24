@@ -1,0 +1,32 @@
+&BASIS 6-311+g(2d,p)
+
+&SCF
+    &ERR 1e-7
+    &MAX 50
+    &COUNT 3
+    &ALPHA 0.04
+    &MIXING ANDERSON
+    &INITIAL
+    &FOCK
+    &COEFF
+&END_SCF
+
+&COORD
+   C  0.476000    -1.085000    -0.182000
+   H  0.208000    -2.003000     0.298000
+   H  1.518000    -1.137000    -0.417000
+   O -0.471000    -0.434000    -1.119000
+   C -0.103000     0.161000     0.270000
+   O -0.237000     1.049000     1.151000
+&END_COORD
+
+&PRINT
+    &CHK
+        &BEGIN  -5 -5 -5
+        &END    5  5  5
+        &GRID  0.5
+    &END_CHK
+    
+    &FOCK
+    &COEFF
+&END_PRINT
