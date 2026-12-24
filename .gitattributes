@@ -1,5 +1,2 @@
 # Auto detect text files and perform LF normalization
-docs/* linguist-documentation
-build/* linguist-generated
-* text=auto
 *.h linguist-language=C
