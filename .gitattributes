@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
+*.html linguist-detectable=false
+docs/* linguist-documentation
+build/* linguist-generated
 * text=auto
+*.h linguist-language=C
