@@ -1,4 +1,6 @@
-I added the qcint library to this hartree fock energy calculation routine that uses gsl. Code was written by Walter Feng, so the credit is his, not mine. # Hartree-Fock
+I added the qcint library to this hartree fock energy calculation routine that uses gsl. Code was written by Walter Feng, so the credit is his, not mine. James, Dec 2026
+
+# Hartree-Fock
 =================Three years later==================
 
 Hey there. Thank you for having interest in this repository. 
